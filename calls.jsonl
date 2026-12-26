@@ -1,0 +1,1470 @@
+{"date": "2026-12-26", "type": "model", "tag": "test", "model": "mini", "prompt": 9, "cached": 0, "completion": 2, "cost": 0.00027151176}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|triage", "model": "haiku", "prompt": 1572, "cached": 0, "completion": 91, "cost": 0.257669984}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|triage", "model": "haiku", "prompt": 1709, "cached": 0, "completion": 134, "cost": 0.29879603}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|triage", "model": "haiku", "prompt": 1546, "cached": 0, "completion": 151, "cost": 0.2861521}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 1468, "cached": 0, "completion": 102, "cost": 0.749053032}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 1476, "cached": 0, "completion": 102, "cost": 0.752247288}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 2251, "cached": 1191, "completion": 96, "cost": 0.61460679696}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 1811, "cached": 1299, "completion": 162, "cost": 0.5046605054400001}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 3556, "cached": 1408, "completion": 72, "cost": 1.01762607648}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 3412, "cached": 1998, "completion": 413, "cost": 1.28801984688}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 3860, "cached": 3298, "completion": 207, "cost": 0.66034854288}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 3947, "cached": 3515, "completion": 619, "cost": 1.2733901544}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 4105, "cached": 1010, "completion": 28, "cost": 1.3127593596}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 4541, "cached": 1384, "completion": 17, "cost": 1.33189295304}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 3641, "cached": 1027, "completion": 314, "cost": 1.57802634912}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 4077, "cached": 1413, "completion": 280, "cost": 1.55601792528}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|review", "model": "mini", "prompt": 680, "cached": 0, "completion": 5, "cost": 0.011179896}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|review", "model": "mini", "prompt": 646, "cached": 0, "completion": 5, "cost": 0.01063687248}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|answer", "model": "mini", "prompt": 475, "cached": 0, "completion": 29, "cost": 0.00943902648}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|answer", "model": "mini", "prompt": 542, "cached": 0, "completion": 24, "cost": 0.01018967664}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|answer", "model": "mini", "prompt": 892, "cached": 0, "completion": 29, "cost": 0.01609905024}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|answer", "model": "mini", "prompt": 1320, "cached": 0, "completion": 63, "cost": 0.02510685216}
+{"date": "2026-12-26", "type": "model", "tag": "налог", "model": "mini", "prompt": 9, "cached": 0, "completion": 2, "cost": 0.00027151176}
+{"date": "2026-12-26", "type": "model", "tag": "налог", "model": "mini", "prompt": 384, "cached": 0, "completion": 2, "cost": 0.00626074176}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "налог", "model": "mini", "prompt": 9, "cached": 0, "completion": 2, "cost": 0.00027151176}
+{"date": "2026-12-26", "type": "model", "tag": "налог", "model": "mini", "prompt": 297, "cached": 0, "completion": 2, "cost": 0.0048712404}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|triage", "model": "mini", "prompt": 960, "cached": 0, "completion": 41, "cost": 0.01795171872}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|triage", "model": "mini", "prompt": 694, "cached": 0, "completion": 47, "cost": 0.01408666896}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|triage", "model": "mini", "prompt": 808, "cached": 0, "completion": 52, "cost": 0.01622682048}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#5|triage", "model": "mini", "prompt": 897, "cached": 0, "completion": 28, "cost": 0.01611502152}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|triage", "model": "mini", "prompt": 861, "cached": 0, "completion": 57, "cost": 0.01739272392}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#2|triage", "model": "mini", "prompt": 707, "cached": 0, "completion": 53, "cost": 0.01467760632}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|triage", "model": "mini", "prompt": 1093, "cached": 0, "completion": 44, "cost": 0.02026755432}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|triage", "model": "mini", "prompt": 1148, "cached": 0, "completion": 46, "cost": 0.02127374496}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#7|triage", "model": "mini", "prompt": 1001, "cached": 0, "completion": 54, "cost": 0.01943704776}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|triage", "model": "mini", "prompt": 1064, "cached": 0, "completion": 56, "cost": 0.02057100864}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 518, "cached": 0, "completion": 10, "cost": 0.00891197424}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|coder", "model": "mini", "prompt": 511, "cached": 0, "completion": 10, "cost": 0.008800175280000001}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|coder", "model": "mini", "prompt": 515, "cached": 0, "completion": 10, "cost": 0.0088640604}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 577, "cached": 0, "completion": 13, "cost": 0.01004593512}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|coder", "model": "mini", "prompt": 574, "cached": 0, "completion": 14, "cost": 0.0100619064}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|coder", "model": "mini", "prompt": 570, "cached": 0, "completion": 17, "cost": 0.01018967664}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|coder", "model": "mini", "prompt": 609, "cached": 0, "completion": 24, "cost": 0.0112597524}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 755, "cached": 0, "completion": 90, "cost": 0.0178079772}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|coder", "model": "mini", "prompt": 687, "cached": 0, "completion": 145, "cost": 0.02023561176}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|coder", "model": "mini", "prompt": 831, "cached": 0, "completion": 41, "cost": 0.0158914236}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1892, "cached": 0, "completion": 115, "cost": 0.03756445056}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|coder", "model": "mini", "prompt": 853, "cached": 0, "completion": 94, "cost": 0.01962870312}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 2028, "cached": 1871, "completion": 54, "cost": 0.02089841988}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|coder", "model": "mini", "prompt": 970, "cached": 0, "completion": 221, "cost": 0.02961075312}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|coder", "model": "mini", "prompt": 1088, "cached": 0, "completion": 10, "cost": 0.01801560384}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|coder", "model": "mini", "prompt": 1212, "cached": 0, "completion": 10, "cost": 0.01999604256}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 2172, "cached": 2023, "completion": 10, "cost": 0.01917352164}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 2480, "cached": 0, "completion": 60, "cost": 0.0434418816}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|coder", "model": "mini", "prompt": 1128, "cached": 1070, "completion": 171, "cost": 0.02039532456}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|coder", "model": "mini", "prompt": 1252, "cached": 1195, "completion": 193, "cost": 0.02278303092}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|review", "model": "mini", "prompt": 540, "cached": 0, "completion": 5, "cost": 0.0089439168}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 2419, "cached": 1172, "completion": 60, "cost": 0.03310846344}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|review", "model": "mini", "prompt": 596, "cached": 0, "completion": 5, "cost": 0.00983830848}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 484, "cached": 0, "completion": 10, "cost": 0.00836895072}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 2569, "cached": 2428, "completion": 10, "cost": 0.0222799356}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 487, "cached": 0, "completion": 10, "cost": 0.00841686456}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 543, "cached": 0, "completion": 16, "cost": 0.009694566960000001}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 546, "cached": 0, "completion": 13, "cost": 0.00955082544}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 2609, "cached": 2550, "completion": 244, "cost": 0.0368936568}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 659, "cached": 0, "completion": 24, "cost": 0.0120583164}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 624, "cached": 0, "completion": 191, "cost": 0.02216813664}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|review", "model": "mini", "prompt": 521, "cached": 0, "completion": 5, "cost": 0.00864046248}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 836, "cached": 0, "completion": 10, "cost": 0.01399084128}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 881, "cached": 0, "completion": 113, "cost": 0.02128971624}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 444, "cached": 0, "completion": 10, "cost": 0.00773009952}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 962, "cached": 0, "completion": 63, "cost": 0.01938913392}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 1015, "cached": 0, "completion": 53, "cost": 0.01959676056}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 503, "cached": 0, "completion": 15, "cost": 0.00899183064}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 1093, "cached": 0, "completion": 10, "cost": 0.01809546024}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 1158, "cached": 0, "completion": 10, "cost": 0.01913359344}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 527, "cached": 0, "completion": 13, "cost": 0.00924737112}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 1219, "cached": 1047, "completion": 19, "cost": 0.01232184252}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 666, "cached": 0, "completion": 24, "cost": 0.01217011536}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 1428, "cached": 1107, "completion": 79, "cost": 0.01901380884}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 1441, "cached": 1259, "completion": 37, "cost": 0.01532444316}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 1626, "cached": 1453, "completion": 10, "cost": 0.01500501756}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 833, "cached": 0, "completion": 175, "cost": 0.02448397224}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 1543, "cached": 1435, "completion": 10, "cost": 0.01382314284}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 1767, "cached": 1589, "completion": 25, "cost": 0.0171291978}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 1029, "cached": 0, "completion": 10, "cost": 0.01707329832}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 1583, "cached": 1528, "completion": 97, "cost": 0.01927733496}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 1478, "cached": 974, "completion": 14, "cost": 0.01672193016}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|review", "model": "mini", "prompt": 526, "cached": 0, "completion": 5, "cost": 0.00872031888}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 1803, "cached": 1764, "completion": 132, "cost": 0.02314238472}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 522, "cached": 0, "completion": 10, "cost": 0.008975859360000001}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 1586, "cached": 1482, "completion": 24, "cost": 0.01502897448}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 588, "cached": 0, "completion": 16, "cost": 0.01041327456}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 1886, "cached": 1120, "completion": 110, "cost": 0.02820528048}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 1628, "cached": 1583, "completion": 24, "cost": 0.0148932186}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 673, "cached": 0, "completion": 15, "cost": 0.01170694824}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 2017, "cached": 1885, "completion": 10, "cost": 0.01779999156}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 1663, "cached": 1626, "completion": 15, "cost": 0.0145338648}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 807, "cached": 0, "completion": 19, "cost": 0.01410264024}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 2287, "cached": 1973, "completion": 24, "cost": 0.02230389252}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 1445, "cached": 989, "completion": 24, "cost": 0.01671394452}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 1040, "cached": 0, "completion": 63, "cost": 0.02063489376}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 1709, "cached": 1517, "completion": 68, "cost": 0.0195248898}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 2322, "cached": 2285, "completion": 121, "cost": 0.02656822428}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 1167, "cached": 1036, "completion": 10, "cost": 0.01100421192}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 1814, "cached": 1720, "completion": 75, "cost": 0.02002798512}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 2464, "cached": 2330, "completion": 10, "cost": 0.02138554392}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 1207, "cached": 1150, "completion": 132, "cost": 0.0185266848}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 1926, "cached": 1824, "completion": 75, "cost": 0.02098626192}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 2466, "cached": 0, "completion": 189, "cost": 0.05145946416}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|review", "model": "mini", "prompt": 447, "cached": 0, "completion": 5, "cost": 0.00745858776}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|review", "model": "mini", "prompt": 479, "cached": 0, "completion": 5, "cost": 0.00796966872}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 2038, "cached": 1936, "completion": 69, "cost": 0.02149734288}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 473, "cached": 0, "completion": 10, "cost": 0.00819326664}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 737, "cached": 0, "completion": 10, "cost": 0.01240968456}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 803, "cached": 0, "completion": 19, "cost": 0.01403875512}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 532, "cached": 0, "completion": 14, "cost": 0.00939111264}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 1957, "cached": 0, "completion": 122, "cost": 0.0390497796}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 569, "cached": 0, "completion": 24, "cost": 0.0106209012}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|review", "model": "mini", "prompt": 419, "cached": 0, "completion": 63, "cost": 0.01071672888}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 752, "cached": 0, "completion": 10, "cost": 0.01264925376}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 662, "cached": 0, "completion": 130, "cost": 0.01887805296}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 818, "cached": 0, "completion": 24, "cost": 0.01459774992}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 813, "cached": 0, "completion": 10, "cost": 0.01362350184}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 1247, "cached": 0, "completion": 27, "cost": 0.0216410844}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 1024, "cached": 0, "completion": 25, "cost": 0.01795171872}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 1486, "cached": 1268, "completion": 14, "cost": 0.01450192224}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 1259, "cached": 1038, "completion": 46, "cost": 0.01475746272}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 1594, "cached": 1483, "completion": 24, "cost": 0.01514875908}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 1888, "cached": 1662, "completion": 74, "cost": 0.02160914184}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 1344, "cached": 1242, "completion": 136, "cost": 0.02023561176}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 967, "cached": 0, "completion": 16, "cost": 0.01646638968}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 1938, "cached": 0, "completion": 10, "cost": 0.03159119184}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 1501, "cached": 1350, "completion": 10, "cost": 0.01383112848}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 1388, "cached": 0, "completion": 39, "cost": 0.02465965632}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 2168, "cached": 1841, "completion": 52, "cost": 0.02324619804}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 1709, "cached": 0, "completion": 44, "cost": 0.0301058628}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 1512, "cached": 1404, "completion": 10, "cost": 0.013575588}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 2331, "cached": 2171, "completion": 10, "cost": 0.02053108044}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 1832, "cached": 1718, "completion": 10, "cost": 0.01617890664}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 1864, "cached": 1428, "completion": 54, "cost": 0.02181676848}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 2065, "cached": 1786, "completion": 14, "cost": 0.01961273184}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 2561, "cached": 2251, "completion": 59, "cost": 0.02669599452}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 1975, "cached": 1883, "completion": 10, "cost": 0.01714516908}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 2702, "cached": 2570, "completion": 68, "cost": 0.02697549192}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 2193, "cached": 945, "completion": 51, "cost": 0.03073672836}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 2173, "cached": 2072, "completion": 24, "cost": 0.01969258824}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 2283, "cached": 2196, "completion": 15, "cost": 0.0198842436}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 2761, "cached": 1834, "completion": 68, "cost": 0.03379522848}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 2389, "cached": 1486, "completion": 59, "cost": 0.03005794896}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 2175, "cached": 1296, "completion": 16, "cost": 0.02541030648}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 2529, "cached": 2393, "completion": 10, "cost": 0.0219205818}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 2866, "cached": 2773, "completion": 68, "cost": 0.02797369692}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 2461, "cached": 2251, "completion": 41, "cost": 0.02394893436}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 2919, "cached": 2272, "completion": 68, "cost": 0.0328209804}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 2655, "cached": 0, "completion": 142, "cost": 0.05147543544}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 2480, "cached": 1739, "completion": 10, "cost": 0.02636059764}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|review", "model": "mini", "prompt": 497, "cached": 0, "completion": 80, "cost": 0.01304853576}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 3015, "cached": 2922, "completion": 55, "cost": 0.02833305072}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 2778, "cached": 2396, "completion": 178, "cost": 0.03660617376}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|coder", "model": "mini", "prompt": 2904, "cached": 0, "completion": 155, "cost": 0.05628279071999999}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 3221, "cached": 2924, "completion": 10, "cost": 0.02873233272}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#9|review", "model": "mini", "prompt": 530, "cached": 0, "completion": 70, "cost": 0.0129367368}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 3850, "cached": 3133, "completion": 305, "cost": 0.05595537948}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 782, "cached": 0, "completion": 10, "cost": 0.01312839216}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 4152, "cached": 0, "completion": 145, "cost": 0.07557609696}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 848, "cached": 0, "completion": 16, "cost": 0.01456580736}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|review", "model": "mini", "prompt": 801, "cached": 0, "completion": 46, "cost": 0.0157317108}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 1133, "cached": 0, "completion": 47, "cost": 0.02109806088}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 1217, "cached": 1126, "completion": 47, "cost": 0.01344781776}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 1301, "cached": 1211, "completion": 77, "cost": 0.01602717948}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 1471, "cached": 1298, "completion": 146, "cost": 0.02245561968}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 1638, "cached": 1477, "completion": 10, "cost": 0.01500501756}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 2062, "cached": 1565, "completion": 28, "cost": 0.02222403612}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 2170, "cached": 2077, "completion": 10, "cost": 0.01871035452}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 2297, "cached": 2132, "completion": 59, "cost": 0.02342986776}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 2443, "cached": 2302, "completion": 10, "cost": 0.02127374496}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 2339, "cached": 1560, "completion": 59, "cost": 0.0286684476}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 2486, "cached": 2346, "completion": 10, "cost": 0.02160914184}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 2613, "cached": 2450, "completion": 59, "cost": 0.02593735872}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 2760, "cached": 2621, "completion": 10, "cost": 0.02378922156}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|coder", "model": "mini", "prompt": 2814, "cached": 0, "completion": 226, "cost": 0.05938121904}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#10|review", "model": "mini", "prompt": 520, "cached": 0, "completion": 117, "cost": 0.01577962464}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#2|answer", "model": "mini", "prompt": 475, "cached": 0, "completion": 29, "cost": 0.00943902648}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#2|answer", "model": "mini", "prompt": 542, "cached": 0, "completion": 24, "cost": 0.01018967664}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#2|answer", "model": "mini", "prompt": 892, "cached": 0, "completion": 29, "cost": 0.01609905024}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#2|answer", "model": "mini", "prompt": 1320, "cached": 0, "completion": 63, "cost": 0.02510685216}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|triage", "model": "haiku", "prompt": 1709, "cached": 1709, "completion": 126, "cost": 0.08527598768000001}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#5|triage", "model": "haiku", "prompt": 1825, "cached": 1243, "completion": 91, "cost": 0.13914179136}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|triage", "model": "haiku", "prompt": 1572, "cached": 1572, "completion": 91, "cost": 0.06518411744}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#6|triage", "model": "haiku", "prompt": 1916, "cached": 1218, "completion": 150, "cost": 0.18572469136}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#4|triage", "model": "haiku", "prompt": 1768, "cached": 1260, "completion": 180, "cost": 0.1768553072}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|triage", "model": "haiku", "prompt": 1546, "cached": 1546, "completion": 149, "cost": 0.09578508992}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#7|triage", "model": "haiku", "prompt": 1971, "cached": 1202, "completion": 92, "cost": 0.16412619704}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#9|triage", "model": "haiku", "prompt": 2116, "cached": 1183, "completion": 97, "cost": 0.18841319016}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#8|triage", "model": "haiku", "prompt": 2066, "cached": 1193, "completion": 193, "cost": 0.23164212136}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#10|triage", "model": "haiku", "prompt": 2195, "cached": 1179, "completion": 145, "cost": 0.22497145008}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#4|coder", "model": "sonnet", "prompt": 1438, "cached": 0, "completion": 103, "cost": 0.7386717}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 1467, "cached": 1088, "completion": 69, "cost": 0.29628321528}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 1456, "cached": 1146, "completion": 46, "cost": 0.23385148176}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 1574, "cached": 1353, "completion": 96, "cost": 0.28478389368}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#4|coder", "model": "sonnet", "prompt": 1787, "cached": 1281, "completion": 102, "cost": 0.4058621673600001}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 2222, "cached": 1190, "completion": 46, "cost": 0.5235385584}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 2735, "cached": 1222, "completion": 68, "cost": 0.75175217832}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#4|coder", "model": "sonnet", "prompt": 3137, "cached": 1461, "completion": 818, "cost": 2.02231541616}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 3164, "cached": 1962, "completion": 693, "cost": 1.64941797072}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 3344, "cached": 2565, "completion": 603, "cost": 1.3560415284}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#4|coder", "model": "sonnet", "prompt": 4195, "cached": 3009, "completion": 17, "cost": 0.5968147910400001}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 4149, "cached": 2980, "completion": 17, "cost": 0.5891006628000001}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 4109, "cached": 3281, "completion": 30, "cost": 0.48332287536}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#4|coder", "model": "sonnet", "prompt": 4267, "cached": 4142, "completion": 338, "cost": 0.72204559752}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 4039, "cached": 995, "completion": 250, "cost": 1.6464792552}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 3645, "cached": 1150, "completion": 341, "cost": 1.577563182}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#4|review", "model": "mini", "prompt": 741, "cached": 0, "completion": 5, "cost": 0.01215414408}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|review", "model": "mini", "prompt": 724, "cached": 0, "completion": 5, "cost": 0.01188263232}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|review", "model": "mini", "prompt": 677, "cached": 0, "completion": 5, "cost": 0.01113198216}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#6|coder", "model": "sonnet", "prompt": 1439, "cached": 0, "completion": 94, "cost": 0.72469683}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#8|coder", "model": "sonnet", "prompt": 1429, "cached": 0, "completion": 96, "cost": 0.723898266}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#10|coder", "model": "sonnet", "prompt": 1403, "cached": 0, "completion": 103, "cost": 0.72469683}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#6|coder", "model": "sonnet", "prompt": 1731, "cached": 1321, "completion": 95, "cost": 0.35762890176}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#8|coder", "model": "sonnet", "prompt": 1771, "cached": 1275, "completion": 102, "cost": 0.401677692}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#10|coder", "model": "sonnet", "prompt": 1960, "cached": 1195, "completion": 52, "cost": 0.4266727452000001}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#8|coder", "model": "sonnet", "prompt": 2804, "cached": 1479, "completion": 106, "cost": 0.7455872642400001}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#10|coder", "model": "sonnet", "prompt": 2902, "cached": 1627, "completion": 449, "cost": 1.27816556712}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#6|coder", "model": "sonnet", "prompt": 3414, "cached": 1366, "completion": 765, "cost": 2.08316599296}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#10|coder", "model": "sonnet", "prompt": 3369, "cached": 2764, "completion": 225, "cost": 0.68920864584}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#6|coder", "model": "sonnet", "prompt": 4426, "cached": 3225, "completion": 17, "cost": 0.609703614}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#10|coder", "model": "sonnet", "prompt": 3715, "cached": 3304, "completion": 190, "cost": 0.57309744024}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#6|coder", "model": "sonnet", "prompt": 3962, "cached": 1314, "completion": 211, "cost": 1.43626526784}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#10|coder", "model": "sonnet", "prompt": 4060, "cached": 3658, "completion": 17, "cost": 0.30450842448}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#6|review", "model": "mini", "prompt": 757, "cached": 0, "completion": 5, "cost": 0.01240968456}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#10|coder", "model": "sonnet", "prompt": 3595, "cached": 1529, "completion": 307, "cost": 1.36407508224}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#8|coder", "model": "sonnet", "prompt": 4180, "cached": 2556, "completion": 1252, "cost": 2.72968340736}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#10|review", "model": "mini", "prompt": 606, "cached": 0, "completion": 5, "cost": 0.009998021280000002}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#8|coder", "model": "sonnet", "prompt": 5118, "cached": 1341, "completion": 17, "cost": 1.57807426296}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#8|coder", "model": "sonnet", "prompt": 4654, "cached": 1366, "completion": 369, "cost": 1.94581298496}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#8|review", "model": "mini", "prompt": 731, "cached": 0, "completion": 5, "cost": 0.01199443128}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|answer", "model": "mini", "prompt": 475, "cached": 0, "completion": 29, "cost": 0.00943902648}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|answer", "model": "mini", "prompt": 542, "cached": 0, "completion": 24, "cost": 0.01018967664}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|answer", "model": "mini", "prompt": 892, "cached": 0, "completion": 29, "cost": 0.01609905024}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|answer", "model": "mini", "prompt": 1320, "cached": 0, "completion": 63, "cost": 0.02510685216}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#5|triage", "model": "sonnet", "prompt": 1897, "cached": 0, "completion": 95, "cost": 0.9091651139999999}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#6|triage", "model": "sonnet", "prompt": 1988, "cached": 0, "completion": 162, "cost": 1.052507352}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#4|triage", "model": "sonnet", "prompt": 1840, "cached": 0, "completion": 206, "cost": 1.063687248}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|triage", "model": "sonnet", "prompt": 1781, "cached": 0, "completion": 206, "cost": 1.04012961}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#2|triage", "model": "sonnet", "prompt": 1641, "cached": 0, "completion": 109, "cost": 0.829308714}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#1|triage", "model": "sonnet", "prompt": 1616, "cached": 0, "completion": 165, "cost": 0.908765832}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#9|triage", "model": "sonnet", "prompt": 2193, "cached": 1226, "completion": 106, "cost": 0.59456284056}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#7|triage", "model": "sonnet", "prompt": 2046, "cached": 1248, "completion": 111, "cost": 0.53577255888}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#8|triage", "model": "sonnet", "prompt": 2141, "cached": 1236, "completion": 190, "cost": 0.70428553416}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#10|triage", "model": "sonnet", "prompt": 2272, "cached": 1220, "completion": 195, "cost": 0.7704545472}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#4|coder", "model": "sonnet", "prompt": 1450, "cached": 1109, "completion": 101, "cost": 0.33288938904}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|coder", "model": "sonnet", "prompt": 1469, "cached": 1148, "completion": 97, "cost": 0.31976099688}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#1|coder", "model": "sonnet", "prompt": 1449, "cached": 1095, "completion": 106, "cost": 0.3456184992}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#4|coder", "model": "sonnet", "prompt": 1797, "cached": 1300, "completion": 102, "cost": 0.402875538}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#1|coder", "model": "sonnet", "prompt": 1898, "cached": 1288, "completion": 97, "cost": 0.43962545328}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|coder", "model": "sonnet", "prompt": 1807, "cached": 1299, "completion": 115, "cost": 0.42799836144}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|coder", "model": "sonnet", "prompt": 2785, "cached": 1513, "completion": 117, "cost": 0.74307977328}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#1|coder", "model": "sonnet", "prompt": 3492, "cached": 1518, "completion": 487, "cost": 1.61447281008}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#4|coder", "model": "sonnet", "prompt": 3147, "cached": 1474, "completion": 762, "cost": 1.93209365544}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#1|coder", "model": "sonnet", "prompt": 3995, "cached": 3353, "completion": 202, "cost": 0.68606230368}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#4|coder", "model": "sonnet", "prompt": 4150, "cached": 3028, "completion": 25, "cost": 0.58464467568}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#1|coder", "model": "sonnet", "prompt": 4421, "cached": 3888, "completion": 23, "cost": 0.37374392328}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|coder", "model": "sonnet", "prompt": 4161, "cached": 2539, "completion": 631, "cost": 1.73652533184}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#4|coder", "model": "sonnet", "prompt": 3685, "cached": 1454, "completion": 302, "cost": 1.41957528024}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#1|coder", "model": "sonnet", "prompt": 4312, "cached": 1425, "completion": 295, "cost": 1.669398042}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|coder", "model": "sonnet", "prompt": 4609, "cached": 1362, "completion": 130, "cost": 1.54760106072}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#4|review", "model": "sonnet", "prompt": 1563, "cached": 0, "completion": 56, "cost": 0.713516934}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#1|review", "model": "sonnet", "prompt": 1614, "cached": 0, "completion": 33, "cost": 0.697146372}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|coder", "model": "sonnet", "prompt": 4853, "cached": 4582, "completion": 23, "cost": 0.29130017592}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#6|coder", "model": "sonnet", "prompt": 1420, "cached": 1115, "completion": 93, "cost": 0.3059298684}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#8|coder", "model": "sonnet", "prompt": 1422, "cached": 1146, "completion": 70, "cost": 0.25860696576}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|coder", "model": "sonnet", "prompt": 4569, "cached": 1355, "completion": 163, "cost": 1.5869063808}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#6|coder", "model": "sonnet", "prompt": 1797, "cached": 1264, "completion": 97, "cost": 0.40811411784}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#8|coder", "model": "sonnet", "prompt": 1751, "cached": 1277, "completion": 153, "cost": 0.47441090112}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|coder", "model": "sonnet", "prompt": 4931, "cached": 4552, "completion": 17, "cost": 0.32388158712}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#8|coder", "model": "sonnet", "prompt": 2935, "cached": 1440, "completion": 156, "cost": 0.8920758444000001}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|coder", "model": "sonnet", "prompt": 5003, "cached": 4882, "completion": 140, "cost": 0.42785461992}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#6|coder", "model": "sonnet", "prompt": 2916, "cached": 1482, "completion": 485, "cost": 1.39451634192}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|coder", "model": "sonnet", "prompt": 5247, "cached": 5000, "completion": 17, "cost": 0.28548663}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#6|coder", "model": "sonnet", "prompt": 3431, "cached": 2734, "completion": 281, "cost": 0.81442348104}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#6|coder", "model": "sonnet", "prompt": 3924, "cached": 3364, "completion": 17, "cost": 0.35820386784}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|coder", "model": "sonnet", "prompt": 5319, "cached": 5199, "completion": 329, "cost": 0.73943832144}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#8|coder", "model": "sonnet", "prompt": 4323, "cached": 1335, "completion": 218, "cost": 1.5838718376}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#6|coder", "model": "sonnet", "prompt": 3996, "cached": 3877, "completion": 215, "cost": 0.5147383831200001}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|review", "model": "sonnet", "prompt": 1707, "cached": 0, "completion": 56, "cost": 0.771013542}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#6|review", "model": "sonnet", "prompt": 1636, "cached": 0, "completion": 56, "cost": 0.74266452}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#10|coder", "model": "sonnet", "prompt": 1410, "cached": 1168, "completion": 104, "cost": 0.30003646608}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#10|coder", "model": "sonnet", "prompt": 1968, "cached": 1199, "completion": 116, "cost": 0.5306138354400001}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#8|coder", "model": "sonnet", "prompt": 4932, "cached": 4172, "completion": 984, "cost": 2.00829263232}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#10|coder", "model": "sonnet", "prompt": 2959, "cached": 1614, "completion": 430, "cost": 1.27535462184}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#8|coder", "model": "sonnet", "prompt": 6055, "cached": 4804, "completion": 17, "cost": 0.68010501624}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#10|coder", "model": "sonnet", "prompt": 3425, "cached": 2843, "completion": 285, "cost": 0.77837630208}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#8|coder", "model": "sonnet", "prompt": 5591, "cached": 1269, "completion": 325, "cost": 2.28529851264}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#10|coder", "model": "sonnet", "prompt": 3854, "cached": 3338, "completion": 17, "cost": 0.33980495328}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#8|review", "model": "sonnet", "prompt": 1876, "cached": 0, "completion": 56, "cost": 0.8384922}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#10|coder", "model": "sonnet", "prompt": 3926, "cached": 3805, "completion": 406, "cost": 0.8182885308}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#10|review", "model": "sonnet", "prompt": 1544, "cached": 0, "completion": 33, "cost": 0.669196632}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#2|answer", "model": "sonnet", "prompt": 1297, "cached": 0, "completion": 128, "cost": 0.722301138}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#2|answer", "model": "sonnet", "prompt": 2882, "cached": 1044, "completion": 211, "cost": 1.10422235664}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#2|answer", "model": "sonnet", "prompt": 4536, "cached": 2599, "completion": 168, "cost": 1.12474545144}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "model", "tag": "перепроверка", "model": "mini", "prompt": 625, "cached": 0, "completion": 5, "cost": 0.0103014756}
+{"date": "2026-12-26", "type": "model", "tag": "перепроверка", "model": "mini", "prompt": 569, "cached": 0, "completion": 5, "cost": 0.009407083920000002}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "model", "tag": "перепроверка", "model": "haiku", "prompt": 1440, "cached": 0, "completion": 377, "cost": 0.392361112}
+{"date": "2026-12-26", "type": "model", "tag": "перепроверка", "model": "haiku", "prompt": 1323, "cached": 0, "completion": 205, "cost": 0.285220442}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#2|triage", "model": "haiku", "prompt": 1572, "cached": 0, "completion": 91, "cost": 0.2158252304}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|triage", "model": "haiku", "prompt": 1709, "cached": 0, "completion": 126, "cost": 0.2490454928}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#1|triage", "model": "haiku", "prompt": 1546, "cached": 0, "completion": 147, "cost": 0.2428699312}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#1|coder", "model": "sonnet", "prompt": 1466, "cached": 0, "completion": 94, "cost": 0.6184079616}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|coder", "model": "sonnet", "prompt": 1457, "cached": 0, "completion": 18, "cost": 0.4941514032}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|coder", "model": "sonnet", "prompt": 1560, "cached": 0, "completion": 94, "cost": 0.648433968}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#1|coder", "model": "sonnet", "prompt": 1903, "cached": 0, "completion": 97, "cost": 0.7627883328}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|coder", "model": "sonnet", "prompt": 2388, "cached": 0, "completion": 107, "cost": 0.9336810288000001}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|coder", "model": "sonnet", "prompt": 4071, "cached": 0, "completion": 59, "cost": 1.3946121696}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#1|coder", "model": "sonnet", "prompt": 3497, "cached": 0, "completion": 689, "cost": 2.2174525152}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#1|coder", "model": "sonnet", "prompt": 4482, "cached": 0, "completion": 17, "cost": 1.4588167152}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|coder", "model": "sonnet", "prompt": 4462, "cached": 0, "completion": 699, "cost": 2.5416694992}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#1|coder", "model": "sonnet", "prompt": 4373, "cached": 0, "completion": 273, "cost": 1.8328640928}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|coder", "model": "sonnet", "prompt": 5001, "cached": 0, "completion": 338, "cost": 2.1372766896}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#1|review", "model": "mini", "prompt": 722, "cached": 0, "completion": 5, "cost": 0.01185068976}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|coder", "model": "sonnet", "prompt": 5285, "cached": 0, "completion": 375, "cost": 2.287087296}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|coder", "model": "sonnet", "prompt": 5353, "cached": 0, "completion": 58, "cost": 1.8025186608}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|coder", "model": "sonnet", "prompt": 5962, "cached": 0, "completion": 21, "cost": 1.9379551152}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|coder", "model": "sonnet", "prompt": 6034, "cached": 0, "completion": 254, "cost": 2.3330845824}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#2|answer", "model": "mini", "prompt": 475, "cached": 0, "completion": 29, "cost": 0.00943902648}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#2|answer", "model": "mini", "prompt": 542, "cached": 0, "completion": 24, "cost": 0.01018967664}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#2|answer", "model": "mini", "prompt": 892, "cached": 0, "completion": 29, "cost": 0.01609905024}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#2|answer", "model": "mini", "prompt": 1320, "cached": 0, "completion": 63, "cost": 0.02510685216}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#2|triage", "model": "haiku", "prompt": 1572, "cached": 0, "completion": 81, "cost": 0.252346224}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#3|triage", "model": "haiku", "prompt": 1709, "cached": 0, "completion": 132, "cost": 0.297731278}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#1|triage", "model": "haiku", "prompt": 1546, "cached": 0, "completion": 128, "cost": 0.2739074520000001}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#3|coder", "model": "sonnet", "prompt": 1461, "cached": 0, "completion": 100, "cost": 0.743063802}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#1|coder", "model": "sonnet", "prompt": 1449, "cached": 0, "completion": 98, "cost": 0.735078162}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#3|coder", "model": "sonnet", "prompt": 1802, "cached": 1289, "completion": 110, "cost": 0.42168970584}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#1|coder", "model": "sonnet", "prompt": 2220, "cached": 1161, "completion": 392, "cost": 1.08599912616}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#1|coder", "model": "sonnet", "prompt": 3030, "cached": 2071, "completion": 493, "cost": 1.23644858376}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#3|coder", "model": "sonnet", "prompt": 3106, "cached": 1455, "completion": 627, "cost": 1.7070902628}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#1|coder", "model": "sonnet", "prompt": 4113, "cached": 2893, "completion": 17, "cost": 0.60668504208}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#3|coder", "model": "sonnet", "prompt": 3893, "cached": 2989, "completion": 101, "cost": 0.61773716784}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#3|coder", "model": "sonnet", "prompt": 4936, "cached": 3759, "completion": 125, "cost": 0.78966799704}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#1|coder", "model": "sonnet", "prompt": 4185, "cached": 4061, "completion": 297, "cost": 0.65357672016}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#1|review", "model": "mini", "prompt": 576, "cached": 0, "completion": 5, "cost": 0.009518882880000001}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#3|coder", "model": "sonnet", "prompt": 5198, "cached": 4917, "completion": 17, "cost": 0.29641098552}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#3|coder", "model": "sonnet", "prompt": 5270, "cached": 5150, "completion": 411, "cost": 0.8688376320000001}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#3|review", "model": "mini", "prompt": 652, "cached": 0, "completion": 5, "cost": 0.01073270016}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#2|answer", "model": "mini", "prompt": 475, "cached": 0, "completion": 29, "cost": 0.00943902648}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#2|answer", "model": "mini", "prompt": 542, "cached": 0, "completion": 24, "cost": 0.01018967664}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#2|answer", "model": "mini", "prompt": 892, "cached": 0, "completion": 29, "cost": 0.01609905024}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#2|answer", "model": "mini", "prompt": 1320, "cached": 0, "completion": 63, "cost": 0.02510685216}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|triage", "model": "haiku", "prompt": 1572, "cached": 1572, "completion": 91, "cost": 0.06518411744}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|triage", "model": "haiku", "prompt": 1709, "cached": 1709, "completion": 124, "cost": 0.08421123568}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|triage", "model": "haiku", "prompt": 1546, "cached": 1546, "completion": 142, "cost": 0.09205845792}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 1465, "cached": 1091, "completion": 108, "cost": 0.35667062496}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 1456, "cached": 1146, "completion": 75, "cost": 0.28016819376}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 1688, "cached": 1361, "completion": 147, "cost": 0.4088168541600001}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 2008, "cached": 1298, "completion": 44, "cost": 0.39522529488}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 3475, "cached": 1244, "completion": 598, "cost": 1.88561723064}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 4241, "cached": 3380, "completion": 29, "cost": 0.4980643668}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 2617, "cached": 1765, "completion": 786, "cost": 1.6519094904}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 3691, "cached": 2333, "completion": 72, "cost": 0.73174016448}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 3942, "cached": 1211, "completion": 48, "cost": 1.20578372616}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 3802, "cached": 1585, "completion": 150, "cost": 1.1754063516}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 4152, "cached": 1223, "completion": 427, "cost": 1.89053638488}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 4096, "cached": 3787, "completion": 17, "cost": 0.27149578872}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 4611, "cached": 4058, "completion": 88, "cost": 0.49097311848}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 4168, "cached": 4046, "completion": 316, "cost": 0.68264444976}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 4994, "cached": 4542, "completion": 17, "cost": 0.35270974752}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|review", "model": "mini", "prompt": 733, "cached": 0, "completion": 5, "cost": 0.01202637384}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 5066, "cached": 4947, "completion": 286, "cost": 0.6623130103200001}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|review", "model": "mini", "prompt": 671, "cached": 0, "completion": 5, "cost": 0.01103615448}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|answer", "model": "mini", "prompt": 475, "cached": 0, "completion": 29, "cost": 0.00943902648}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|answer", "model": "mini", "prompt": 542, "cached": 0, "completion": 24, "cost": 0.01018967664}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|answer", "model": "mini", "prompt": 892, "cached": 0, "completion": 29, "cost": 0.01609905024}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|answer", "model": "mini", "prompt": 1320, "cached": 0, "completion": 63, "cost": 0.02510685216}
+{"date": "2026-12-26", "type": "model", "tag": "налог", "model": "mini", "prompt": 9, "cached": 0, "completion": 2, "cost": 0.00027151176}
+{"date": "2026-12-26", "type": "model", "tag": "налог", "model": "mini", "prompt": 384, "cached": 0, "completion": 2, "cost": 0.00626074176}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "налог", "model": "mini", "prompt": 9, "cached": 0, "completion": 2, "cost": 0.00027151176}
+{"date": "2026-12-26", "type": "model", "tag": "налог", "model": "mini", "prompt": 297, "cached": 0, "completion": 2, "cost": 0.0048712404}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|triage", "model": "mini", "prompt": 953, "cached": 0, "completion": 51, "cost": 0.01847877096}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#5|triage", "model": "mini", "prompt": 853, "cached": 0, "completion": 42, "cost": 0.01630667688}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|triage", "model": "mini", "prompt": 671, "cached": 0, "completion": 39, "cost": 0.01320824856}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#2|triage", "model": "mini", "prompt": 681, "cached": 0, "completion": 54, "cost": 0.01432623816}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|triage", "model": "mini", "prompt": 827, "cached": 0, "completion": 53, "cost": 0.01659415992}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|triage", "model": "mini", "prompt": 777, "cached": 0, "completion": 57, "cost": 0.0160511364}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#7|triage", "model": "mini", "prompt": 985, "cached": 0, "completion": 70, "cost": 0.0202036692}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|triage", "model": "mini", "prompt": 1025, "cached": 0, "completion": 68, "cost": 0.02071475016}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 519, "cached": 0, "completion": 10, "cost": 0.00892794552}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|coder", "model": "mini", "prompt": 510, "cached": 0, "completion": 10, "cost": 0.008784204}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|coder", "model": "mini", "prompt": 504, "cached": 0, "completion": 10, "cost": 0.008688376320000002}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|coder", "model": "mini", "prompt": 559, "cached": 0, "completion": 15, "cost": 0.009886222319999999}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|coder", "model": "mini", "prompt": 553, "cached": 0, "completion": 16, "cost": 0.00985427976}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 568, "cached": 0, "completion": 15, "cost": 0.01002996384}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 607, "cached": 0, "completion": 24, "cost": 0.01122780984}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|coder", "model": "mini", "prompt": 606, "cached": 0, "completion": 25, "cost": 0.01127572368}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|coder", "model": "mini", "prompt": 892, "cached": 0, "completion": 170, "cost": 0.02510685216}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|coder", "model": "mini", "prompt": 735, "cached": 0, "completion": 53, "cost": 0.01512480216}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 767, "cached": 0, "completion": 103, "cost": 0.01883013912}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|coder", "model": "mini", "prompt": 1083, "cached": 0, "completion": 10, "cost": 0.01793574744}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|coder", "model": "mini", "prompt": 879, "cached": 0, "completion": 118, "cost": 0.02157719928}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 891, "cached": 0, "completion": 83, "cost": 0.01953287544}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|coder", "model": "mini", "prompt": 1218, "cached": 1034, "completion": 43, "cost": 0.01394292744}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|coder", "model": "mini", "prompt": 1018, "cached": 0, "completion": 10, "cost": 0.01689761424}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1013, "cached": 0, "completion": 24, "cost": 0.01771214952}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|coder", "model": "mini", "prompt": 1366, "cached": 1229, "completion": 10, "cost": 0.01264126812}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|coder", "model": "mini", "prompt": 1265, "cached": 0, "completion": 126, "cost": 0.02825319432}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1105, "cached": 0, "completion": 81, "cost": 0.02282295912}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|coder", "model": "mini", "prompt": 1346, "cached": 0, "completion": 241, "cost": 0.0368936568}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|coder", "model": "mini", "prompt": 1412, "cached": 1273, "completion": 10, "cost": 0.01302457884}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1225, "cached": 1096, "completion": 81, "cost": 0.01598725128}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#1|review", "model": "mini", "prompt": 562, "cached": 0, "completion": 5, "cost": 0.00929528496}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1345, "cached": 1217, "completion": 81, "cost": 0.01693754244}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|coder", "model": "mini", "prompt": 1452, "cached": 1395, "completion": 139, "cost": 0.02093036244}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 520, "cached": 0, "completion": 10, "cost": 0.0089439168}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#4|review", "model": "mini", "prompt": 518, "cached": 0, "completion": 5, "cost": 0.00859254864}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 569, "cached": 0, "completion": 17, "cost": 0.01017370536}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1454, "cached": 1337, "completion": 81, "cost": 0.01772013516}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#7|coder", "model": "mini", "prompt": 492, "cached": 0, "completion": 10, "cost": 0.00849672096}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1563, "cached": 1447, "completion": 81, "cost": 0.01858258428}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 766, "cached": 0, "completion": 170, "cost": 0.02309447088}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#7|coder", "model": "mini", "prompt": 541, "cached": 0, "completion": 16, "cost": 0.0096626244}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1672, "cached": 1556, "completion": 81, "cost": 0.01945301904}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 957, "cached": 0, "completion": 93, "cost": 0.02122583112}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#7|coder", "model": "mini", "prompt": 880, "cached": 0, "completion": 141, "cost": 0.02306252832}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1781, "cached": 1666, "completion": 83, "cost": 0.0204432384}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 1187, "cached": 0, "completion": 10, "cost": 0.01959676056}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#7|coder", "model": "mini", "prompt": 1042, "cached": 0, "completion": 59, "cost": 0.02041129584}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#7|coder", "model": "mini", "prompt": 1140, "cached": 1030, "completion": 16, "cost": 0.01100421192}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1903, "cached": 1776, "completion": 24, "cost": 0.01774409208}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 1504, "cached": 1158, "completion": 19, "cost": 0.01598725128}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#7|coder", "model": "mini", "prompt": 1479, "cached": 1155, "completion": 59, "cost": 0.018167331}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 2001, "cached": 1908, "completion": 83, "cost": 0.02202439512}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 1707, "cached": 1528, "completion": 47, "cost": 0.01806351768}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 1849, "cached": 1718, "completion": 10, "cost": 0.0164504184}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#7|coder", "model": "mini", "prompt": 1517, "cached": 0, "completion": 59, "cost": 0.02799765384}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1844, "cached": 0, "completion": 157, "cost": 0.03948100416000001}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#7|coder", "model": "mini", "prompt": 1615, "cached": 1505, "completion": 43, "cost": 0.01652228916}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|review", "model": "mini", "prompt": 401, "cached": 0, "completion": 42, "cost": 0.00908765832}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 2059, "cached": 1833, "completion": 222, "cost": 0.03242968404}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#7|coder", "model": "mini", "prompt": 1763, "cached": 1621, "completion": 10, "cost": 0.0158514954}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 729, "cached": 0, "completion": 10, "cost": 0.01228191432}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|review", "model": "mini", "prompt": 612, "cached": 0, "completion": 79, "cost": 0.01482134784}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 785, "cached": 0, "completion": 16, "cost": 0.01355961672}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#7|coder", "model": "mini", "prompt": 1743, "cached": 1089, "completion": 174, "cost": 0.03025758996}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 801, "cached": 0, "completion": 10, "cost": 0.01343184648}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#7|review", "model": "mini", "prompt": 511, "cached": 0, "completion": 5, "cost": 0.00848074968}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1080, "cached": 0, "completion": 103, "cost": 0.02382914976}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 857, "cached": 0, "completion": 17, "cost": 0.014773434}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 474, "cached": 0, "completion": 10, "cost": 0.008209237920000001}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1204, "cached": 1071, "completion": 79, "cost": 0.01572372516}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 1113, "cached": 0, "completion": 163, "cost": 0.0281893092}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 523, "cached": 0, "completion": 14, "cost": 0.00924737112}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1322, "cached": 1196, "completion": 16, "cost": 0.01258536864}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 546, "cached": 0, "completion": 13, "cost": 0.00955082544}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1617, "cached": 1367, "completion": 78, "cost": 0.01989222924}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 1297, "cached": 1133, "completion": 208, "cost": 0.024955125}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 861, "cached": 0, "completion": 24, "cost": 0.01528451496}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1739, "cached": 0, "completion": 87, "cost": 0.03333206136}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 1208, "cached": 0, "completion": 162, "cost": 0.02964269568}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 1585, "cached": 1259, "completion": 208, "cost": 0.028548663}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1865, "cached": 1728, "completion": 79, "cost": 0.02103417576}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 1391, "cached": 1196, "completion": 10, "cost": 0.01330407624}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 1873, "cached": 1556, "completion": 163, "cost": 0.02790182616}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 1983, "cached": 1855, "completion": 87, "cost": 0.02241569148}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 1539, "cached": 1342, "completion": 43, "cost": 0.0166101312}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 1646, "cached": 0, "completion": 10, "cost": 0.02692757808}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 2114, "cached": 1362, "completion": 79, "cost": 0.02793376872000001}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 2096, "cached": 0, "completion": 146, "cost": 0.0428030304}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 2221, "cached": 2105, "completion": 15, "cost": 0.01962071748}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 2322, "cached": 2082, "completion": 102, "cost": 0.02697549192}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|coder", "model": "mini", "prompt": 1626, "cached": 0, "completion": 139, "cost": 0.03484933296}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 2260, "cached": 2211, "completion": 24, "cost": 0.01997208564}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#8|review", "model": "mini", "prompt": 509, "cached": 0, "completion": 5, "cost": 0.00844880712}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 2501, "cached": 2314, "completion": 102, "cost": 0.02798168256}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 2420, "cached": 2262, "completion": 55, "cost": 0.02410066152}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 2680, "cached": 2493, "completion": 102, "cost": 0.02941111212}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 2552, "cached": 2424, "completion": 10, "cost": 0.0220403664}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 3002, "cached": 2460, "completion": 58, "cost": 0.03200644512}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 2810, "cached": 2670, "completion": 208, "cost": 0.03684574296}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|coder", "model": "mini", "prompt": 2878, "cached": 0, "completion": 153, "cost": 0.0557397672}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 3098, "cached": 2791, "completion": 191, "cost": 0.03939316212}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#3|review", "model": "mini", "prompt": 500, "cached": 0, "completion": 105, "cost": 0.0146935776}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 3369, "cached": 3088, "completion": 102, "cost": 0.03566386824}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 3499, "cached": 3360, "completion": 102, "cost": 0.03556804056}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 3629, "cached": 3491, "completion": 102, "cost": 0.03659818812000001}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|coder", "model": "mini", "prompt": 3491, "cached": 0, "completion": 153, "cost": 0.06553016184}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#6|review", "model": "mini", "prompt": 597, "cached": 0, "completion": 5, "cost": 0.00985427976}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#2|answer", "model": "mini", "prompt": 469, "cached": 0, "completion": 29, "cost": 0.0093431988}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на mini|#2|answer", "model": "mini", "prompt": 872, "cached": 0, "completion": 81, "cost": 0.01910165088}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#5|triage", "model": "haiku", "prompt": 1836, "cached": 0, "completion": 83, "cost": 0.288547792}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|triage", "model": "haiku", "prompt": 1574, "cached": 0, "completion": 93, "cost": 0.2590009240000001}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|triage", "model": "haiku", "prompt": 1732, "cached": 0, "completion": 126, "cost": 0.297598184}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|triage", "model": "haiku", "prompt": 1542, "cached": 0, "completion": 131, "cost": 0.2749722040000001}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#6|triage", "model": "haiku", "prompt": 1981, "cached": 0, "completion": 125, "cost": 0.330206214}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#4|triage", "model": "haiku", "prompt": 1787, "cached": 0, "completion": 206, "cost": 0.347508434}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#8|triage", "model": "haiku", "prompt": 2090, "cached": 1187, "completion": 100, "cost": 0.18606008824}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#7|triage", "model": "haiku", "prompt": 2020, "cached": 1199, "completion": 96, "cost": 0.17314464648}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 1487, "cached": 0, "completion": 104, "cost": 0.759833646}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#4|coder", "model": "sonnet", "prompt": 1497, "cached": 0, "completion": 44, "cost": 0.667998786}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 1452, "cached": 0, "completion": 99, "cost": 0.737873136}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 1974, "cached": 1299, "completion": 145, "cost": 0.5425922954400001}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#4|coder", "model": "sonnet", "prompt": 1597, "cached": 1415, "completion": 92, "cost": 0.2648038224}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 1686, "cached": 1358, "completion": 97, "cost": 0.32926390848}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 4137, "cached": 1594, "completion": 479, "cost": 1.83131487864}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 3275, "cached": 1282, "completion": 546, "cost": 1.70875127592}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#4|coder", "model": "sonnet", "prompt": 2466, "cached": 1335, "completion": 800, "cost": 1.7719336596}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 4807, "cached": 1552, "completion": 17, "cost": 1.37638893912}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 4065, "cached": 3161, "completion": 17, "cost": 0.48907253616}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#4|coder", "model": "sonnet", "prompt": 3441, "cached": 2278, "completion": 17, "cost": 0.56428129368}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|coder", "model": "sonnet", "prompt": 4221, "cached": 1586, "completion": 240, "cost": 1.48607969016}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|coder", "model": "sonnet", "prompt": 4056, "cached": 1230, "completion": 380, "cost": 1.7745689208}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#4|coder", "model": "sonnet", "prompt": 3287, "cached": 1234, "completion": 346, "cost": 1.41174935304}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#3|review", "model": "mini", "prompt": 563, "cached": 0, "completion": 5, "cost": 0.00931125624}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#1|review", "model": "mini", "prompt": 578, "cached": 0, "completion": 5, "cost": 0.00955082544}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#4|review", "model": "mini", "prompt": 784, "cached": 0, "completion": 5, "cost": 0.01284090912}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#6|coder", "model": "sonnet", "prompt": 1478, "cached": 0, "completion": 46, "cost": 0.663606684}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#6|coder", "model": "sonnet", "prompt": 1580, "cached": 1397, "completion": 97, "cost": 0.27261377832}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#6|coder", "model": "sonnet", "prompt": 2980, "cached": 1213, "completion": 1033, "cost": 2.39411084328}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#6|coder", "model": "sonnet", "prompt": 4280, "cached": 2758, "completion": 17, "cost": 0.72295596048}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#6|coder", "model": "sonnet", "prompt": 4352, "cached": 4237, "completion": 242, "cost": 0.56776303272}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#6|review", "model": "mini", "prompt": 855, "cached": 0, "completion": 5, "cost": 0.01397487}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|answer", "model": "mini", "prompt": 469, "cached": 0, "completion": 29, "cost": 0.0093431988}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "команда|#2|answer", "model": "mini", "prompt": 872, "cached": 0, "completion": 81, "cost": 0.01910165088}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#5|triage", "model": "sonnet", "prompt": 1909, "cached": 0, "completion": 88, "cost": 0.9027766020000001}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#2|triage", "model": "sonnet", "prompt": 1644, "cached": 0, "completion": 99, "cost": 0.81453528}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#6|triage", "model": "sonnet", "prompt": 2060, "cached": 0, "completion": 185, "cost": 1.1179896}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|triage", "model": "sonnet", "prompt": 1804, "cached": 0, "completion": 190, "cost": 1.023759048}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#1|triage", "model": "sonnet", "prompt": 1609, "cached": 0, "completion": 163, "cost": 0.9027766020000001}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#4|triage", "model": "sonnet", "prompt": 1860, "cached": 0, "completion": 226, "cost": 1.103615448}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#8|triage", "model": "sonnet", "prompt": 2169, "cached": 1232, "completion": 92, "cost": 0.56041624392}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#7|triage", "model": "sonnet", "prompt": 2099, "cached": 1246, "completion": 115, "cost": 0.56405769576}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#1|coder", "model": "sonnet", "prompt": 1447, "cached": 1096, "completion": 46, "cost": 0.24862491576}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|coder", "model": "sonnet", "prompt": 1505, "cached": 1075, "completion": 68, "cost": 0.314634216}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#4|coder", "model": "sonnet", "prompt": 1491, "cached": 1094, "completion": 104, "cost": 0.35956142664}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#1|coder", "model": "sonnet", "prompt": 1549, "cached": 1360, "completion": 97, "cost": 0.2738275956}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|coder", "model": "sonnet", "prompt": 1969, "cached": 1325, "completion": 98, "cost": 0.455980044}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#4|coder", "model": "sonnet", "prompt": 1998, "cached": 1306, "completion": 145, "cost": 0.54960368736}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#1|coder", "model": "sonnet", "prompt": 3138, "cached": 1158, "completion": 505, "cost": 1.63411748448}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|coder", "model": "sonnet", "prompt": 3473, "cached": 1605, "completion": 578, "cost": 1.7202665688}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#1|coder", "model": "sonnet", "prompt": 3658, "cached": 3009, "completion": 163, "cost": 0.61558104504}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#4|coder", "model": "sonnet", "prompt": 3945, "cached": 1594, "completion": 626, "cost": 1.98943055064}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|coder", "model": "sonnet", "prompt": 4253, "cached": 3306, "completion": 17, "cost": 0.51087333336}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#4|coder", "model": "sonnet", "prompt": 4764, "cached": 3903, "completion": 17, "cost": 0.49560478968}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#1|coder", "model": "sonnet", "prompt": 4005, "cached": 3612, "completion": 17, "cost": 0.29944552872}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|coder", "model": "sonnet", "prompt": 4334, "cached": 1512, "completion": 273, "cost": 1.61108689872}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#4|coder", "model": "sonnet", "prompt": 4179, "cached": 1626, "completion": 231, "cost": 1.44024211656}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#1|coder", "model": "sonnet", "prompt": 3997, "cached": 1090, "completion": 309, "cost": 1.6890427164}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#3|review", "model": "sonnet", "prompt": 1583, "cached": 0, "completion": 56, "cost": 0.7215025740000001}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#4|review", "model": "sonnet", "prompt": 1600, "cached": 0, "completion": 33, "cost": 0.691556424}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#1|review", "model": "sonnet", "prompt": 1573, "cached": 0, "completion": 56, "cost": 0.717509754}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#6|coder", "model": "sonnet", "prompt": 1495, "cached": 1062, "completion": 99, "cost": 0.36492777672}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#6|coder", "model": "sonnet", "prompt": 1966, "cached": 1315, "completion": 97, "cost": 0.4568584644000001}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#6|coder", "model": "sonnet", "prompt": 3366, "cached": 1606, "completion": 1032, "cost": 2.40227216736}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#6|coder", "model": "sonnet", "prompt": 4654, "cached": 3141, "completion": 31, "cost": 0.75395621496}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#6|coder", "model": "sonnet", "prompt": 4726, "cached": 4611, "completion": 190, "cost": 0.49665889416}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#6|review", "model": "sonnet", "prompt": 1781, "cached": 0, "completion": 33, "cost": 0.7638264659999999}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#2|answer", "model": "sonnet", "prompt": 1303, "cached": 0, "completion": 96, "cost": 0.673588734}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#2|answer", "model": "sonnet", "prompt": 2631, "cached": 1087, "completion": 205, "cost": 0.97862421072}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "всё на Sonnet|#2|answer", "model": "sonnet", "prompt": 4368, "cached": 2281, "completion": 174, "cost": 1.18406278536}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "model", "tag": "перепроверка", "model": "mini", "prompt": 591, "cached": 0, "completion": 5, "cost": 0.00975845208}
+{"date": "2026-12-26", "type": "model", "tag": "перепроверка", "model": "mini", "prompt": 547, "cached": 0, "completion": 5, "cost": 0.00905571576}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "model", "tag": "перепроверка", "model": "haiku", "prompt": 1401, "cached": 0, "completion": 33, "cost": 0.204033102}
+{"date": "2026-12-26", "type": "model", "tag": "перепроверка", "model": "haiku", "prompt": 1318, "cached": 0, "completion": 277, "cost": 0.322886044}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#2|triage", "model": "haiku", "prompt": 1574, "cached": 0, "completion": 94, "cost": 0.2176353088}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#1|triage", "model": "haiku", "prompt": 1542, "cached": 0, "completion": 131, "cost": 0.2339260144}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|triage", "model": "haiku", "prompt": 1732, "cached": 0, "completion": 128, "cost": 0.2525591744}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#1|coder", "model": "sonnet", "prompt": 1452, "cached": 0, "completion": 53, "cost": 0.5484537552000001}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|coder", "model": "sonnet", "prompt": 1488, "cached": 0, "completion": 94, "cost": 0.6254353248}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#1|coder", "model": "sonnet", "prompt": 1561, "cached": 0, "completion": 97, "cost": 0.6535447776000001}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|coder", "model": "sonnet", "prompt": 1965, "cached": 0, "completion": 145, "cost": 0.8592548640000002}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#1|coder", "model": "sonnet", "prompt": 3150, "cached": 0, "completion": 622, "cost": 1.999604256}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|coder", "model": "sonnet", "prompt": 4128, "cached": 0, "completion": 660, "cost": 2.3726933568}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#1|coder", "model": "sonnet", "prompt": 3790, "cached": 0, "completion": 162, "cost": 1.46935776}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|coder", "model": "sonnet", "prompt": 4978, "cached": 0, "completion": 17, "cost": 1.6172518128}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#1|coder", "model": "sonnet", "prompt": 4135, "cached": 0, "completion": 17, "cost": 1.347976032}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|coder", "model": "sonnet", "prompt": 4393, "cached": 0, "completion": 295, "cost": 1.8743894208}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#3|review", "model": "mini", "prompt": 680, "cached": 0, "completion": 5, "cost": 0.011179896}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#1|coder", "model": "sonnet", "prompt": 4127, "cached": 0, "completion": 263, "cost": 1.7383141152}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#1|review", "model": "mini", "prompt": 745, "cached": 0, "completion": 5, "cost": 0.0122180292}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#2|answer", "model": "mini", "prompt": 469, "cached": 0, "completion": 29, "cost": 0.0093431988}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "без кэша|#2|answer", "model": "mini", "prompt": 872, "cached": 0, "completion": 81, "cost": 0.01910165088}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "list_issues"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_repository_tree"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#2|triage", "model": "haiku", "prompt": 1574, "cached": 1574, "completion": 93, "cost": 0.06627016448}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#1|triage", "model": "haiku", "prompt": 1542, "cached": 1542, "completion": 131, "cost": 0.08615973184}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#3|triage", "model": "haiku", "prompt": 1732, "cached": 1732, "completion": 135, "cost": 0.09031226464}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#1|coder", "model": "sonnet", "prompt": 1451, "cached": 1089, "completion": 107, "cost": 0.35021822784}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "tool", "tool": "search"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#3|coder", "model": "sonnet", "prompt": 1492, "cached": 1041, "completion": 44, "cost": 0.28360201896}
+{"date": "2026-12-26", "type": "tool", "tool": "list_files"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#1|coder", "model": "sonnet", "prompt": 1709, "cached": 1345, "completion": 97, "cost": 0.3432228072}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#3|coder", "model": "sonnet", "prompt": 1592, "cached": 1418, "completion": 98, "cost": 0.27128816208}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "read_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#3|coder", "model": "sonnet", "prompt": 3096, "cached": 1236, "completion": 481, "cost": 1.55036409216}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#1|coder", "model": "sonnet", "prompt": 3298, "cached": 1309, "completion": 610, "cost": 1.81023278904}
+{"date": "2026-12-26", "type": "tool", "tool": "write_file"}
+{"date": "2026-12-26", "type": "tool", "tool": "replace_in_file"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#3|coder", "model": "sonnet", "prompt": 3760, "cached": 2975, "completion": 17, "cost": 0.435616662}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#1|coder", "model": "sonnet", "prompt": 4146, "cached": 3164, "completion": 17, "cost": 0.52031235984}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#3|coder", "model": "sonnet", "prompt": 3831, "cached": 3713, "completion": 274, "cost": 0.6033310732800001}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#1|coder", "model": "sonnet", "prompt": 4218, "cached": 4099, "completion": 290, "cost": 0.6416142314400001}
+{"date": "2026-12-26", "type": "tool", "tool": "run_tests"}
+{"date": "2026-12-26", "type": "tool", "tool": "new_tests_on_original"}
+{"date": "2026-12-26", "type": "tool", "tool": "diff"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#3|review", "model": "mini", "prompt": 560, "cached": 0, "completion": 5, "cost": 0.0092633424}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#1|review", "model": "mini", "prompt": 622, "cached": 0, "completion": 5, "cost": 0.01025356176}
+{"date": "2026-12-26", "type": "tool", "tool": "run_acceptance"}
+{"date": "2026-12-26", "type": "tool", "tool": "changed_files"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#2|answer", "model": "mini", "prompt": 469, "cached": 0, "completion": 29, "cost": 0.0093431988}
+{"date": "2026-12-26", "type": "tool", "tool": "get_file_contents"}
+{"date": "2026-12-26", "type": "model", "tag": "без сжатия|#2|answer", "model": "mini", "prompt": 872, "cached": 0, "completion": 81, "cost": 0.01910165088}

@@ -1,0 +1,13 @@
+{
+ "repo": "kurushin-mm/github-duty-agent",
+ "issues": {
+  "empty-cart-line": 1,
+  "test-command": 2,
+  "combined-catalog-filters": 3,
+  "fractional-pour": 4,
+  "returnable-container": 5,
+  "atomic-reservation": 6,
+  "zero-volume-duplicate": 7,
+  "unknown-checkout-amount": 8
+ }
+}

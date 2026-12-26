@@ -1,0 +1,29 @@
+{
+ "github": {
+  "add_issue_comment": "78819d9e10c2ce58",
+  "create_branch": "d76252f3efb0e516",
+  "create_pull_request": "2ab244b122a24dd9",
+  "get_file_contents": "0eef430c28d136e9",
+  "get_repository_tree": "fe1297ab98490075",
+  "issue_read": "fee166151df56233",
+  "issue_write": "9717342f8408e554",
+  "list_issues": "2977b5f10f2b9a66",
+  "push_files": "42bf00e58f5db157"
+ },
+ "sandbox": {
+  "list_files": "658fa48f6687c127",
+  "read_file": "fc2e6b3d95faed04",
+  "search": "d88fc357e4c16648",
+  "replace_in_file": "a56dbe9ad5ab656a",
+  "write_file": "8b1d3d4707880542",
+  "run_tests": "11e17a5e21340ff3",
+  "diff": "76ffd444122d06ea",
+  "changed_files": "e1e5e03258644c73",
+  "new_tests_on_original": "4fbcac56a6c13670",
+  "run_acceptance": "5987532506920441"
+ },
+ "answer": {
+  "get_file_contents": "0eef430c28d136e9",
+  "get_repository_tree": "fe1297ab98490075"
+ }
+}
